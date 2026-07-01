@@ -1,8 +1,8 @@
-<h1 align="center">Hi 👋, Manmath here</h1>
+<h1 align="center">Hi 👋, I'm Manmath</h1>
 
 ---
 
-<h3 align="center"> Competitive Programmer (Meta Hackercup SemiFinalist), Web Development and AI&ML :)</h3>
+<h3 align="center"> Competitive Programmer (Meta Hackercup SemiFinalist), Distributed System and AI&ML :)</h3>
 
 ---
 
@@ -43,6 +43,50 @@
 <!-- <p align="center"><img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=omamar106&layout=compact&theme=vision-friendly-dark&langs_count=12&size_weight=0.5&count_weight=0.5"></p> -->
 
 ---
+<h1 align="center">Merged Pull Requests</h1>
+
+<table align="center">
+  <tr>
+    <th>Repository</th>
+    <th>Merged PRs</th>
+  </tr>
+  <tr>
+    <td><b>Karmada</b></td>
+    <td>
+      <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Amerged+is%3Apr+author%3Amanmathbh">
+        <img src="https://img.shields.io/badge/-View%20PRs-333333?style=for-the-badge&logo=github&logoColor=white" alt="View PRs"/>
+      </a>
+      <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Amerged+is%3Apr+author%3Amanmathbh">
+        <img src="https://img.shields.io/badge/Karmada-3178C6?style=for-the-badge" alt="Karmada"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Kubescape</b></td>
+    <td>
+      <a href="https://github.com/kubescape/kubescape/pulls?q=is%3Apr+is%3Amerged+author%3Amanmathbh">
+        <img src="https://img.shields.io/badge/-View%20PRs-333333?style=for-the-badge&logo=github&logoColor=white" alt="View PRs"/>
+      </a>
+      <a href="https://github.com/kubescape/kubescape/pulls?q=is%3Apr+is%3Amerged+author%3Amanmathbh">
+        <img src="https://img.shields.io/badge/Kubescape-3178C6?style=for-the-badge" alt="Kubescape"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>cel-admission-library</b></td>
+    <td>
+      <a href="https://github.com/kubescape/cel-admission-library/pulls?q=is%3Apr+is%3Amerged+author%3Amanmathbh">
+        <img src="https://img.shields.io/badge/-View%20PRs-333333?style=for-the-badge&logo=github&logoColor=white" alt="View PRs"/>
+      </a>
+      <a href="https://github.com/kubescape/cel-admission-library/pulls?q=is%3Apr+is%3Amerged+author%3Amanmathbh">
+        <img src="https://img.shields.io/badge/cel--admission--library-3178C6?style=for-the-badge" alt="cel-admission-library"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+---
 
 **Currently pursuing:**
 
@@ -54,6 +98,12 @@
 <div align="center">
      <img src="https://github-readme-streak-stats.herokuapp.com/?user=manmathbh&theme=dark&background=000000" alt="GitHub Streak">
 </div>
+
+---
+
+## GitHub Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=manmathbh&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
 
 ---
 [![An image of @omamar106's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/manmath)](https://holopin.io/@manmathbh)
