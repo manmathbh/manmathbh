@@ -1,29 +1,36 @@
-<h1 align="center">Hi 👋, I'm Manmath</h1>
-
----
+<h1 align="center">Hi , I'm Manmath</h1>
 
 <h3 align="center"> Competitive Programmer (Meta Hackercup SemiFinalist), Distributed System and AI&ML :)</h3>
 
 ---
 
-<h1 align="center">Coding Platforms</h1>
+<h1 align="center">Coding Profiles</h1>
 
 <div>
+
+   <p align="center">
+      <a href="https://codeforces.com/profile/Manmath_H"><img src="https://codeforces.org/s/22481/images/codeforces-sponsored-by-ton.png" height="60" width="188"></a> &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://www.codechef.com/users/mnmth"><img src="https://cdn.codechef.com/images/cc-logo.svg" height="60" width="188"></a> &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://leetcode.com/u/Manmath_H/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/LeetCode_Logo_2.png" height="60" width="188"></a> &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://atcoder.jp/users/codesniperman"><img src="https://tech-blog.s-yoshiki.com/images/thumbnail/atcoder-logo.jpg" height="60" width="188"></a>
+   </p>
+<!--
 <p>
-    * <img src="https://cdn.codechef.com/images/cc-logo.svg" height="50" width="150">
-    <span class="rating">4 &#9733</span> (1829 Highest) &nbsp;<a href = "https://www.codechef.com/users/mnmth">Profile</a>
+    * <a href="https://www.codechef.com/users/mnmth"><img src="https://cdn.codechef.com/images/cc-logo.svg" height="50" width="150"></a>
+    <span class="rating">4 &#9733</span> (1829 Highest)
 </p>
-<p> * &nbsp;&nbsp;&nbsp;&nbsp;</tab><img src ="https://codeforces.org/s/22481/images/codeforces-sponsored-by-ton.png" height="40" width="125">
-    <span class="cfcolor">&nbsp; Expert </span>(1735 Highest) &nbsp;<a href = "https://codeforces.com/profile/Manmath_H">Profile</a>
-</p>
-<p>
-    * &nbsp;&nbsp;&nbsp;&nbsp;</tab><img src ="https://upload.wikimedia.org/wikipedia/commons/c/c2/LeetCode_Logo_2.png" height="40" width="125">  
-    <span class="cfcolor">&nbsp;&nbsp;&nbsp;Guardian </span>(2250 Highest) &nbsp;<a href = "https://leetcode.com/u/Manmath_H/">Profile</a>
+<p> 
+    * &nbsp;&nbsp;&nbsp;&nbsp;</tab><a href="https://codeforces.com/profile/Manmath_H"><img src="https://codeforces.org/s/22481/images/codeforces-sponsored-by-ton.png" height="40" width="125"></a>
+    <span class="cfcolor">&nbsp; Expert </span>(1735 Highest)
 </p>
 <p>
-    * &nbsp;&nbsp;&nbsp;&nbsp;</tab><img src ="https://tech-blog.s-yoshiki.com/images/thumbnail/atcoder-logo.jpg" height="40" width="125">  
-    <span class="cfcolor">&nbsp;&nbsp;&nbsp;Brown </span>(603 Highest) &nbsp;<a href = "https://atcoder.jp/users/codesniperman">Profile</a>
+    * &nbsp;&nbsp;&nbsp;&nbsp;</tab><a href="https://leetcode.com/u/Manmath_H/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/LeetCode_Logo_2.png" height="40" width="125"></a>&nbsp;&nbsp;
+    <span class="cfcolor">&nbsp;&nbsp;&nbsp;Guardian </span>(2250 Highest)
 </p>
+<p>
+    * &nbsp;&nbsp;&nbsp;&nbsp;</tab><a href="https://atcoder.jp/users/codesniperman"><img src="https://tech-blog.s-yoshiki.com/images/thumbnail/atcoder-logo.jpg" height="40" width="125"></a>&nbsp;&nbsp;
+    <span class="cfcolor">&nbsp;&nbsp;&nbsp;Brown </span>(603 Highest)
+</p>-->
 </div>
 
 ---
@@ -86,11 +93,10 @@
 </table>
 
 ---
----
 
 **Currently pursuing:**
 
-- **B.Tech in ECE and minor in Computer Science and Engineering** from SGGSIET Vishnupuri
+- **B.Tech in ECE and minor in Computer Science and Engineering** at SGGSIE&T
 
 ---
 
@@ -106,9 +112,10 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=manmathbh&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
 
 ---
+<!--
 [![An image of @omamar106's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/manmath)](https://holopin.io/@manmathbh)
 
----
+--- -->
 
 <h3 align="center">Socials </h3>
 <br>
