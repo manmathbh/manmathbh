@@ -134,7 +134,7 @@
   <a href="https://leetcode.com/u/Manmath_H/">
     <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" alt="leetcode">
   </a> &nbsp;&nbsp;
-  <a href="https://www.kaggle.com/manmathcp">
+  <a href="https://www.kaggle.com/manmathbh">
     <img src="https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle">
   </a> &nbsp;&nbsp;
   <a href="https://www.hackerrank.com/profile/manmathcp">
