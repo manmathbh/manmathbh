@@ -11,7 +11,7 @@
    <p align="center">
       <a href="https://codeforces.com/profile/Manmath_H"><img src="https://codeforces.org/s/22481/images/codeforces-sponsored-by-ton.png" height="60" width="188"></a> &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://www.codechef.com/users/mnmth"><img src="https://cdn.codechef.com/images/cc-logo.svg" height="60" width="188"></a> &nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://leetcode.com/u/Manmath_H/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/LeetCode_Logo_2.png" height="60" width="188"></a> &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://leetcode.com/u/Manmath_H/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116" height="60" width="188"></a> &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://atcoder.jp/users/codesniperman"><img src="https://tech-blog.s-yoshiki.com/images/thumbnail/atcoder-logo.jpg" height="60" width="188"></a>
    </p>
 <!--
