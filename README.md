@@ -96,7 +96,7 @@
 
 **Currently pursuing:**
 
-- **B.Tech in ECE and minor in Computer Science and Engineering** at SGGSIE&T
+- **B.Tech in E&TC with Computer Science Engineering** at SGGSIE&T
 
 ---
 
